@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title><?php echo $__env->yieldContent('meta_title'); ?></title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta content="" name="description" />
+    <meta content="" name="author" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="csrf-token" content="<?php echo e(csrf_token()); ?>" />
+    <!-- App favicon -->
+    <link rel="shortcut icon" href="<?php echo e(!empty(App\Helpers\Helpers\Helper::getVisualImages()->favicon_image_path) && Storage::exists(App\Helpers\Helpers\Helper::getVisualImages()->favicon_image_path) ? url('/').Storage::url(App\Helpers\Helpers\Helper::getVisualImages()->favicon_image_path) : URL::asset('package_assets/images/construction_inventory_old.png')); ?>">
+
+    <!-- third party css -->
+    <link href="<?php echo e(URL::asset('package_assets/libs/datatables.net-bs5/css/dataTables.bootstrap5.min.css')); ?>" rel="stylesheet" type="text/css" />
+    <link href="<?php echo e(URL::asset('package_assets/libs/datatables.net-responsive-bs5/css/responsive.bootstrap5.min.css')); ?>" rel="stylesheet" type="text/css" />
+    <link href="<?php echo e(URL::asset('package_assets/libs/datatables.net-buttons-bs5/css/buttons.bootstrap5.min.css')); ?>" rel="stylesheet" type="text/css" />
+    <link href="<?php echo e(URL::asset('package_assets/libs/datatables.net-select-bs5/css/select.bootstrap5.min.css')); ?>" rel="stylesheet" type="text/css" />
+    <!-- third party css end -->
+
+    <!-- App css -->
+    <link href="<?php echo e(URL::asset('package_assets/css/app.min.css')); ?>" rel="stylesheet" type="text/css" id="app-style" />
+    <link href="<?php echo e(URL::asset('package_assets/css/style.css')); ?>" rel="stylesheet" type="text/css" id="style" />
+    <link href="<?php echo e(URL::asset('package_assets/css/common.css')); ?>" rel="stylesheet" type="text/css" id="style" />
+
+    <!-- icons -->
+    <link href="<?php echo e(URL::asset('package_assets/css/icons.min.css')); ?>" rel="stylesheet" type="text/css" />
+
+    <!-- Plugins css -->
+    <link href="<?php echo e(URL::asset('package_assets/libs/dropzone/min/dropzone.min.css')); ?>" rel="stylesheet" type="text/css" />
+    <link href="<?php echo e(URL::asset('package_assets/libs/dropify/css/dropify.min.css')); ?>" rel="stylesheet" type="text/css" />
+
+    <!-- Toastr Css -->
+    <link rel="stylesheet" href="<?php echo e(URL::asset('package_assets/libs/toastr/build/toastr.min.css')); ?>" />
+   
+    <!-- summer note Css -->
+    <link rel="stylesheet" href="<?php echo e(URL::asset('package_assets/libs/summernote/summernote.min.css')); ?>" />
+
+    <?php echo $__env->yieldContent('css'); ?>
+</head>
+<?php /**PATH C:\xampp\htdocs\Uday\laravel-package\resources\views/Admin/Includes/header.blade.php ENDPATH**/ ?>
